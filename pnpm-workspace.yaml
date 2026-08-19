@@ -1,2 +1,5 @@
+# sharp is pulled in as an optional Next.js dependency but never used:
+# images are unoptimized and the app is statically exported.
+# Block its build script to reduce supply-chain surface.
 allowBuilds:
-  sharp: true
+  sharp: false

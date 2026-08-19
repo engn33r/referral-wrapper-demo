@@ -26,7 +26,14 @@ pnpm dev
 
 ## Building for Production
 
+The app is statically exported to the `build/` directory:
+
 ```bash
 pnpm build
-pnpm start
+```
+
+Serve `build/` with any static file server or host, e.g.:
+
+```bash
+npx serve build
 ```
